@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axo Support</title>
+<meta name="description" content="Help and answers for Axo, a study app for iPhone.">
+<style>
+  :root {
+    --paper: #F5F0FF;
+    --card: #FFFFFF;
+    --ink: #2A2745;
+    --ink-soft: #6E6890;
+    --line: #2A2745;
+    --accent: #FFD54A;
+    --pop: #FF9CC5;
+    --link: #5B3BE0;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #17142A;
+      --card: #241F3D;
+      --ink: #F2F0FF;
+      --ink-soft: #A7A3C4;
+      --line: #07060E;
+      --link: #B9A8FF;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans Hebrew", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px; }
+  .card {
+    background: var(--card);
+    border: 2.5px solid var(--line);
+    border-radius: 22px;
+    box-shadow: 0 5px 0 var(--line);
+    padding: 28px 24px;
+    margin-bottom: 32px;
+  }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+  .brand { font-weight: 800; font-size: 22px; letter-spacing: -0.01em; }
+  .lang-link {
+    font-weight: 700; font-size: 15px; text-decoration: none;
+    background: var(--accent); color: #2A2745;
+    border: 2px solid var(--line); border-radius: 999px; padding: 4px 14px;
+    box-shadow: 0 3px 0 var(--line);
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.015em; }
+  h2 { font-size: 20px; margin: 28px 0 8px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-inline-start: 22px; }
+  li { margin-bottom: 6px; }
+  .updated { color: var(--ink-soft); font-size: 15px; margin-bottom: 20px; }
+  .summary {
+    background: var(--pop); color: #2A2745;
+    border: 2px solid var(--line); border-radius: 16px;
+    padding: 14px 16px; margin: 0 0 8px;
+  }
+  .summary p { margin: 0; }
+  a { color: var(--link); }
+  footer { text-align: center; color: var(--ink-soft); font-size: 14px; }
+  [dir="rtl"] { font-family: -apple-system, BlinkMacSystemFont, "SF Hebrew", "Noto Sans Hebrew", Arial, sans-serif; }
+  details { border-top: 2px solid color-mix(in srgb, var(--ink) 12%, transparent); padding: 10px 0; }
+  details:last-of-type { border-bottom: 2px solid color-mix(in srgb, var(--ink) 12%, transparent); margin-bottom: 14px; }
+  summary { font-weight: 700; cursor: pointer; }
+  details p { margin: 8px 0 0; }
+  .button {
+    display: inline-block; font-weight: 800; text-decoration: none;
+    background: var(--accent); color: #2A2745;
+    border: 2.5px solid var(--line); border-radius: 16px; padding: 10px 18px;
+    box-shadow: 0 4px 0 var(--line); margin: 4px 0 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <span class="brand">Axo</span>
+    <a class="lang-link" href="#he" lang="he">עברית</a>
+  </header>
+
+  <article class="card" id="en">
+    <h1>Axo Support</h1>
+    <p>Axo is a study app for iPhone that helps you prepare for the CCDV-F exam in short lessons, with practice questions and a timed mock exam. If something isn't working or you have a question, this page is for you.</p>
+
+    <h2>Get help</h2>
+    <p>Open an issue on GitHub and describe what happened. It helps to include your iPhone model, your iOS version and the screen you were on.</p>
+    <a class="button" href="https://github.com/TamerAbu/axo-app/issues/new">Ask a question or report a problem</a>
+    <p>You need a free GitHub account to post. Issues are public, so please don't include personal details.</p>
+
+    <h2>Report a wording problem in a lesson</h2>
+    <p>Tap the flag in the lesson. Your reports are listed in Profile → Settings → Wording reports, where "Share the list" sends them wherever you like, for example as an attachment to a GitHub issue.</p>
+
+    <h2>Common questions</h2>
+    <details>
+      <summary>Where is my progress saved?</summary>
+      <p>On your iPhone. If your iPhone is signed in to iCloud, Axo also keeps a copy in your own iCloud account, so reinstalling Axo or setting up a new iPhone brings your progress back.</p>
+    </details>
+    <details>
+      <summary>How do I move my progress to another iPhone?</summary>
+      <p>With iCloud it happens on its own. You can also go to Profile → Settings → Backup, tap "Save a backup file", and on the other iPhone tap "Load a backup file".</p>
+    </details>
+    <details>
+      <summary>Does Axo need the internet?</summary>
+      <p>No. All lessons, questions and mock exams work offline.</p>
+    </details>
+    <details>
+      <summary>Can I study in Hebrew?</summary>
+      <p>Yes. Choose the language in Profile → Settings → Language. Lessons and explanations follow that language; exam-style questions stay in English, like the real exam.</p>
+    </details>
+    <details>
+      <summary>Will Axo make sure I pass?</summary>
+      <p>Axo helps you prepare, but no app can promise a result. Check the current official exam guide before you book your exam.</p>
+    </details>
+    <details>
+      <summary>Is Axo an official app?</summary>
+      <p>No. Axo is an unofficial, independent study app. It isn't affiliated with or endorsed by the exam's provider.</p>
+    </details>
+
+    <h2>Privacy</h2>
+    <p>Axo doesn't collect any data. Read the full <a href="privacy.html">privacy policy</a>.</p>
+  </article>
+
+  <article class="card" id="he" lang="he" dir="rtl">
+    <h1>תמיכה ב-Axo</h1>
+    <p>Axo היא אפליקציית לימוד לאייפון שעוזרת להתכונן למבחן CCDV-F בשיעורים קצרים, עם שאלות תרגול ומבחן תרגול עם טיימר. אם משהו לא עובד או שיש לכם שאלה, העמוד הזה בשבילכם.</p>
+
+    <h2>קבלת עזרה</h2>
+    <p>פתחו פנייה (Issue) ב-GitHub ותארו מה קרה. כדאי לציין את דגם האייפון, את גרסת ה-iOS ואת המסך שבו הייתם.</p>
+    <a class="button" href="https://github.com/TamerAbu/axo-app/issues/new">שאלה או דיווח על בעיה</a>
+    <p>כדי לפרסם צריך חשבון GitHub חינמי. הפניות גלויות לכולם, אז בבקשה אל תכתבו בהן פרטים אישיים.</p>
+
+    <h2>דיווח על ניסוח בשיעור</h2>
+    <p>לוחצים על הדגל בשיעור. הדיווחים נשמרים בפרופיל ← הגדרות ← דיווחים על ניסוח, ושם ״שיתוף הרשימה״ שולח אותם לאן שתרצו, למשל כקובץ מצורף לפנייה ב-GitHub.</p>
+
+    <h2>שאלות נפוצות</h2>
+    <details>
+      <summary>איפה נשמרת ההתקדמות שלי?</summary>
+      <p>באייפון שלכם. אם האייפון מחובר ל-iCloud, נשמר גם עותק בחשבון ה-iCloud שלכם, כך שהתקנה מחדש או אייפון חדש מחזירים את ההתקדמות.</p>
+    </details>
+    <details>
+      <summary>איך מעבירים את ההתקדמות לאייפון אחר?</summary>
+      <p>עם iCloud זה קורה לבד. אפשר גם להיכנס לפרופיל ← הגדרות ← גיבוי, ללחוץ על ״שמירת קובץ גיבוי״, ובאייפון השני ללחוץ על ״טעינת קובץ גיבוי״.</p>
+    </details>
+    <details>
+      <summary>האפליקציה צריכה אינטרנט?</summary>
+      <p>לא. כל השיעורים, השאלות ומבחני התרגול עובדים גם בלי אינטרנט.</p>
+    </details>
+    <details>
+      <summary>אפשר ללמוד בעברית?</summary>
+      <p>כן. בוחרים שפה בפרופיל ← הגדרות ← שפה. השיעורים וההסברים יהיו בשפה הזו, והשאלות בסגנון המבחן נשארות באנגלית, כמו במבחן האמיתי.</p>
+    </details>
+    <details>
+      <summary>Axo מבטיחה שאעבור את המבחן?</summary>
+      <p>Axo עוזרת להתכונן, אבל שום אפליקציה לא יכולה להבטיח תוצאה. כדאי לבדוק את מדריך המבחן הרשמי העדכני לפני שקובעים מועד.</p>
+    </details>
+    <details>
+      <summary>Axo היא אפליקציה רשמית?</summary>
+      <p>לא. Axo היא אפליקציית לימוד עצמאית ולא רשמית, ואין לה קשר לגוף שמפעיל את המבחן.</p>
+    </details>
+
+    <h2>פרטיות</h2>
+    <p>האפליקציה לא אוספת שום מידע. אפשר לקרוא את <a href="privacy.html">מדיניות הפרטיות המלאה</a>.</p>
+  </article>
+
+  <footer>© 2026 Tamer Abu Shakra</footer>
+</main>
+</body>
+</html>
